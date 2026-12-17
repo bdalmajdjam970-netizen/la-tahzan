@@ -1,0 +1,27 @@
+{
+  "name": "لا تحزن إن الله معنا",
+  "short_name": "لا تحزن",
+  "description": "خطب • مناظرات • توبة ورحمة ومغفرة",
+  "start_url": "/la-tahzan/",
+  "display": "standalone",
+  "background_color": "#07271A",
+  "theme_color": "#0F5132",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "banner.jpg.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "banner.jpg.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+
+      
+    }
+  ]
+}
